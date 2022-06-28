@@ -33,9 +33,29 @@ Create a small report showing what you have done.
 1. Research what the object-oriented programming is, and compare it with other programming paradigms. Explain the fundamentals of OOP.
 2. Explain what **composition** and **inheritance** are. Explain **why** using composition is preferrable over inheritance.
 3. Explain what the different **types of data access** are. Explain why favoring **private** properties and methods is considered a **good coding practice**.
-3. [This code](https://github.com/SwanLab/Swan/blob/master/FEM/computemasterslave.m) and [this code](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m) perform similar actions, but the second follows an object-oriented approach. Explain the **difference** between the private methods in lines 31-75 and the method in line 81 (_hint: look at lines 29 and 79_).
-4. Take a look at [this class](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m), [this class](https://github.com/SwanLab/Swan/blob/master/FEM/Problem/ElasticProblem.m) and [this class](https://github.com/SwanLab/Swan/blob/01036402f3bf9ba6bca3461d343c46f81005ca03/FEM/Mesh/Symmetrizer.m). **List** all the design patterns that you notice, as well as any clean code practices you find.
+4. [This code](https://github.com/SwanLab/Swan/blob/master/FEM/computemasterslave.m) and [this code](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m) perform similar actions, but the second follows an object-oriented approach. Explain the **difference** between the private methods in lines 31-75 and the method in line 81 (_hint: look at lines 29 and 79_).
+5. Take a look at [this class](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m), [this class](https://github.com/SwanLab/Swan/blob/master/FEM/Problem/ElasticProblem.m) and [this class](https://github.com/SwanLab/Swan/blob/01036402f3bf9ba6bca3461d343c46f81005ca03/FEM/Mesh/Symmetrizer.m). **List** all the design patterns that you notice, as well as any clean code practices you find.
 
 # Task 3 - Test-driven development
 
+## Description
+An important aspect of Swan is that tests are the main driving force of the development. Setting up benchmark cases as tests and then ensuring that this code always passes these tests is Swan's bread and butter. This week you will:
+1. Learn about unit testing
+2. Set up your own tests
+
+## To-do
+1. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
+2. **Create various tests** for your code (remember that units you test can have various scopes!). Explain which tests you have created and **why**, as well as how you have **validated** that the results are accurate.
+3. Run a **code coverage analysis** within MATLAB using the tests you have created. Comment on the results you have obtained: are they good enough?
+
 # Task 4 - Code refactoring
+## Description
+It is time to put into practice what you have been learning this past weeks. This week you will
+1. Learn about code refactoring
+2. Refactor your own code
+
+## To-do
+1. **Refactor** the **tests** you had previously created so that they follow an **object-oriented** approach.
+2. **Refactor** your _Estructures Aeroespacials_ code to follow an **object-oriented** approach. Ensure that all tests still pass.
+3. After an initial refactoring, work on applying **clean code practices** to ensure readability and maintainability.
+4. **Explain** which **strategy** you followed to refactor the code, which **roadblocks** you hit and how you **overcame** them.
