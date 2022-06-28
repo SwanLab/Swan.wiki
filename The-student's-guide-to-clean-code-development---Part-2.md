@@ -30,6 +30,7 @@ In this week you will be continuing the learning process of how to analyze and r
 2. Take note of the public properties and functions of your classes and **write** them in their respective boxes.
 3. **Replace** current single lines with their corresponding UML model link (compositions, associations and inheritances).
 4. Make a neat copy and **present** the final result in a PDF file of your UML diagram.
+5. **Write** a small report in PDF explaining with your own words the differences between composition, association and inheritance, and how each link is graphically represented. From your point of view, explain also the advantages and disadvantages of UML modeling.
 
 
 ***
