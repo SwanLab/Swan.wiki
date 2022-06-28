@@ -3,7 +3,7 @@
 
 ## Description
 
-In this week you are requested to:
+During the following two weeks you will learn how to analyze the sequence of any code using Matlab and also to represent this logical relationship with a UML diagram. More specifically, you are requested to:
 
 * Understand how the sequence of any code is analyzed with Matlab.
 * Represent graphically the sequence of your Object-Oriented code.
@@ -19,7 +19,7 @@ In this week you are requested to:
 
 ## Description
 
-In this week you are requested to:
+In this week you will be continuing the learning process of how to analyze and represent any code with the UML model. Previous work carried out last week will be improved. More specifically, you are requested to:
 
 * Understand how the sequence of any code is analyzed with Matlab.
 * Represent graphically the sequence of your Object-Oriented code, using the Unified Modeling Language tool diagram.
@@ -37,19 +37,31 @@ In this week you are requested to:
 
 ## Description
 
+In this week you will use the concepts previously learnt regarding UML modeling, applied to the Swan repository's code. At this point, you are familiar with the basis of Object-Oriented Programming and how your first OOP code works. Nevertheless, the UML tool will allow you to understand efficiently how other people's code work. More specifically, you are requested to:
 
+* Understand how the sequence of FEM code inside the Swan repository is analyzed with Matlab.
+* Represent graphically the UML diagram of the FEM code.
 
 ## To Do
 
+1. Take note of the names, public properties and public functions of FEM classes and **write** them in separate boxes.
+2. Draw the corresponding UML model links (compositions, associations and inheritances). **Note:** remember to use the step-in button while debugging your code.
+3. Make a neat copy and **present** the final result in a PDF file of the FEM UML diagram.
 
 ***
 # Week 9: UML of Topology Optimization code in Swan repository
 
 ## Description
 
+In this week you will consolidate the concepts previously learnt regarding UML modeling, applied again to the Swan repository's code. More specifically, you are requested to:
 
+* Understand how the sequence of Topology Optimization code inside the Swan repository is analyzed with Matlab.
+* Represent graphically the UML diagram of the Topology Optimization code.
 
 ## To Do
 
+1. Take note of the names, public properties and public functions of FEM classes and **write** them in separate boxes.
+2. Draw the corresponding UML model links (compositions, associations and inheritances). **Note:** remember to use the step-in button while debugging your code.
+3. Make a neat copy and **present** the final result in a PDF file of the FEM UML diagram.
 
 ***
