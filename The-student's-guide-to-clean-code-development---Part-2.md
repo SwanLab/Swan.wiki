@@ -7,12 +7,17 @@ During the following two weeks you will learn how to analyze the sequence of any
 
 * Understand how the sequence of any code is analyzed with Matlab.
 * Represent graphically the sequence of your Object-Oriented code.
+* Get introduced in UML modeling.
 
 ## To Do
 
 1. Take note of the name of your classes and **write** them in separate boxes.
 2. **Join** each box with a single line, following your code sequence. **Note:** it is advisable to use the step-in button while debugging your code.
 3. Make a neat copy and **present** the final result in a PDF file of your sequence diagram.
+4. **Write** a small report in PDF explaining with your own words the following topics:
+* Definition of the Unified Modeling Language.
+* Explanation of the differences between composition, association and inheritance, and how each link is graphically represented.
+5. OPTIONAL. If you are ready, start thinking by which UML links you would **replace** current single lines, following your code sequence.
 
 ***
 # Week 7: UML of your Object-Oriented code. Part 2
@@ -30,7 +35,7 @@ In this week you will be continuing the learning process of how to analyze and r
 2. Take note of the public properties and functions of your classes and **write** them in their respective boxes.
 3. **Replace** current single lines with their corresponding UML model link (compositions, associations and inheritances).
 4. Make a neat copy and **present** the final result in a PDF file of your UML diagram.
-5. **Write** a small report in PDF explaining with your own words the differences between composition, association and inheritance, and how each link is graphically represented. From your point of view, explain also the advantages and disadvantages of UML modeling.
+5. **Write** a small report in PDF explaining with your own words and opinion the advantages and disadvantages of UML modeling.
 
 
 ***
