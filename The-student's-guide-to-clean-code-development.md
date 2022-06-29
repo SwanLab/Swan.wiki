@@ -11,13 +11,13 @@ The goal of this week is to do your first steps. It mostly involves setting up t
 2. Create your first repository using code you have previously written.
 
 ## To-do
-Create a small report showing what you have done.
+Create a small report (perhaps as a MATLAB live script) showing what you have done.
 1. Get familiarized with GitHub. Look around the "Code" and "Pull requests" tabs. Briefly explain **what** GitHub is and what it is **used** for.
 2. Explain the **differences** between GitHub and Git.
-3. Create a **GitHub account** and **install GitHub Desktop**. 
-5. Create a repository of the code you developed in the _Estructures Aeroespacials_ subject. Include a **link to your repository**. Take a look at the [basic Git commands](https://git-scm.com/docs) and see how they are implemented in GitHub Desktop.
-6. Include a **screenshot** of GitHub desktop where you have committed (but not yet pushed) a change, and where you have changed two files, but those changes are not yet commited. Explain the **differences** between **committing** and **pushing**.
-7. Create a **branch** of your repository. Make some small changes while in this branch and push them. Open a **pull request**.
+3. Create a **GitHub account** and **install GitHub Desktop**. Create a repository of the code you developed in the _Estructures Aeroespacials_ subject. Include a **screenshot** of GitHub Desktop's interface, as well as a **link to your repository**.
+5. Take a look at the [basic Git commands](https://git-scm.com/docs) and see how they are implemented in GitHub Desktop. **List** which actions cannot be performed using GitHub Desktop. Explain the **differences** between **committing** and **pushing**.
+6. Include a **screenshot** of GitHub desktop where you have committed (but not yet pushed) a change, and where you have changed two files, but those changes are not yet commited.
+7. Create a **branch** of your repository. Make some small changes while in this branch and push them. Open a **pull request**, and include a link it.
 8. Explain any difficulties that you have encountered in the process
 
 # Task 2 - Object-oriented programming and clean code in MATLAB
@@ -36,7 +36,7 @@ Create a small report showing what you have done.
 3. Explain what the different **types of data access** are. Explain why favoring **private** properties and methods is considered a **good coding practice**.
 4. [This code](https://github.com/SwanLab/Swan/blob/master/FEM/computemasterslave.m) and [this code](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m) perform similar actions, but the second follows an object-oriented approach. Explain the **difference** between the private methods in lines 31-75 and the method in line 81 (_hint: look at lines 29 and 79_).
 5. Take a look at [this class](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m), [this class](https://github.com/SwanLab/Swan/blob/master/FEM/Problem/ElasticProblem.m) and [this class](https://github.com/SwanLab/Swan/blob/01036402f3bf9ba6bca3461d343c46f81005ca03/FEM/Mesh/Symmetrizer.m). **List** all the design patterns that you notice, as well as any clean code practices you find.
-6. Create a **_Solver_ class** in MATLAB, which will act as the parent class of two types of Solver: **Direct** and **Iterative**. Implement these classes as well. **Replace** the solving process in your code with the new Solver class. 
+6. Create a **_Solver_ class** in MATLAB, which will act as the parent class of two types of Solver: **Direct** and **Iterative**. Implement these classes as well. **Replace** the solving process in your code with the new Solver class. Push the changes and include a link to your commit.
 
 # Task 3 - Test-driven development
 
@@ -48,18 +48,19 @@ An important aspect of Swan is that tests are the main driving force of the deve
 ## To-do
 1. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
 2. **Create various tests** for your code (remember that units you test can have various scopes!). Explain which tests you have created and **why**, as well as how you have **validated** that the results are accurate.
-3. Run a **code coverage analysis** within MATLAB using the tests you have created. Comment on the results you have obtained: are they good enough?
+3. Run a **code coverage analysis** within MATLAB using the tests you have created. Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
 
 # Task 4 - Code refactoring
 ## Description
-It is time to put into practice what you have been learning this past weeks. This week you will
+It is time to put into practice what you have been learning these past weeks. This week you will
 1. Learn about code refactoring
 2. Refactor your own code
+This task is complex and will probably take some time -- do not worry, it is normal. Sharing your thoughts, problems and ideas with your supervisor is more than encouraged!
 
 ## To-do
 1. **Refactor** the **tests** you had previously created so that they follow an **object-oriented** approach.
 2. **Refactor** your _Estructures Aeroespacials_ code to follow an **object-oriented** approach. Ensure that all tests still pass.
-3. After an initial refactoring, work on applying **clean code practices** to ensure readability and maintainability.
+3. After an initial refactoring, work on applying **clean code practices** to ensure readability and maintainability. Link some commits, and highlight which clean code practices you have applied.
 4. **Explain** which **strategy** you followed to refactor the code, which **roadblocks** you hit and how you **overcame** them.
 
 # Task 5: UML of your Object-Oriented code. Part 1
