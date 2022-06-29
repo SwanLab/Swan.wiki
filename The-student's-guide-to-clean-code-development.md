@@ -69,19 +69,23 @@ This task is complex and will probably take some time -- do not worry, it is nor
 
 During the following two weeks you will learn how to analyze the sequence of any code using Matlab and also to represent this logical relationship with a UML diagram. More specifically, you are requested to:
 
-* Understand how the sequence of any code is analyzed with Matlab.
-* Represent graphically the sequence of your Object-Oriented code.
 * Get introduced in UML modeling.
+* Understand how the sequence of any code is analyzed with Matlab.
+* Represent graphically the sequence of your Object-Oriented code, using the Unified Modeling Language tool diagram.
 
 ## To Do
 
-1. Take note of the name of your classes and **write** them in separate boxes.
-2. **Join** each box with a single line, following your code sequence. **Note:** it is advisable to use the step-in button while debugging your code.
-3. Make a neat copy and **present** the final result in a PDF file of your sequence diagram.
-4. **Write** a small report in PDF explaining with your own words the following topics:
+1. **Write** a small report in PDF explaining with your own words the following topics:
 * Definition of the Unified Modeling Language.
 * Explanation of the differences between composition, association and inheritance, and how each link is graphically represented.
-5. OPTIONAL. If you are ready, start thinking by which UML links you would **replace** current single lines, following your code sequence.
+2. **Create** a new _toy_ example, with the corresponding set of classes and based in the topic you prefer. You can also use an example from the Internet. Show a screenshot of the first commit of your _toy_ example.
+3. Make a neat copy of your first UML diagram of previous _toy_ example and **present** the final result in a PDF file.
+4. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
+* Speak with your mentor and **review** your first UML.
+
+**Hints:**
+* Use the step-in button while debugging your code.
+* Use the _Lucidchart_ software for your UML modeling.
 
 # Task 6: UML of your Object-Oriented code. Part 2
 
@@ -94,11 +98,14 @@ In this week you will be continuing the learning process of how to analyze and r
 
 ## To Do
 
-1. **Recover** your code sequence diagram performed in week 6.
-2. Take note of the public properties and functions of your classes and **write** them in their respective boxes.
-3. **Replace** current single lines with their corresponding UML model link (compositions, associations and inheritances).
-4. Make a neat copy and **present** the final result in a PDF file of your UML diagram.
-5. **Write** a small report in PDF explaining with your own words and opinion the advantages and disadvantages of UML modeling.
+1. **Write** a small report in PDF with your first UML diagram improvement points discussed with your mentor in previous task.
+2. Refactor your code, based in the improvement points, and **show** a screenshot of the refactoring commit.
+3. Make a neat copy of your improved UML diagram of the _toy_ example and **present** the final result in a PDF file.
+4. **Write** a small report in PDF explaining with your own words and opinion the advantages and disadvantages of UML modeling.
+
+**Hints:**
+* Use the step-in button while debugging your code.
+* Use the _Lucidchart_ software for your UML modeling.
 
 # Task 7: UML of FEM code in Swan repository
 
@@ -111,9 +118,12 @@ In this week you will use the concepts previously learnt regarding UML modeling,
 
 ## To Do
 
-1. Take note of the names, public properties and public functions of FEM classes and **write** them in separate boxes.
-2. **Draw** the corresponding UML model links (compositions, associations and inheritances). **Note:** remember to use the step-in button while debugging your code.
-3. Make a neat copy and **present** the final result in a PDF file of the FEM UML diagram.
+1. Make a neat copy of your FEM UML diagram and **present** the final result in a PDF file.
+2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
+
+**Hints:**
+* Use the step-in button while debugging your code.
+* Use the _Lucidchart_ software for your UML modeling.
 
 # Task 8: UML of Topology Optimization code in Swan repository
 
@@ -126,6 +136,10 @@ In this week you will consolidate the concepts previously learnt regarding UML m
 
 ## To Do
 
-1. Take note of the names, public properties and public functions of Topology Optimization classes and **write** them in separate boxes.
-2. **Draw** the corresponding UML model links (compositions, associations and inheritances). **Note:** remember to use the step-in button while debugging your code.
-3. Make a neat copy and **present** the final result in a PDF file of the Topology Optimization UML diagram.
+1. Make a neat copy of your Topology Optimization UML diagram and **present** the final result in a PDF file.
+2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
+
+**Hints:**
+* Use the step-in button while debugging your code.
+* Use the _Lucidchart_ software for your UML modeling.
+* Run the TopOpt_Computer class with a debug point at the constructor function.
