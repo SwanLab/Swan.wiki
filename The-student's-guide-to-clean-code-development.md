@@ -16,7 +16,7 @@ Create a small report (perhaps as a MATLAB live script) showing what you have do
 2. Explain the **differences** between GitHub and Git.
 3. Create a **GitHub account** and **install GitHub Desktop**. Create a repository of the code you developed in the _Estructures Aeroespacials_ subject. Include a **screenshot** of GitHub Desktop's interface, as well as a **link to your repository**.
 5. Take a look at the [basic Git commands](https://git-scm.com/docs) and see how they are implemented in GitHub Desktop. **List** which actions cannot be performed using GitHub Desktop. Explain the **differences** between **committing** and **pushing**.
-6. Include a **screenshot** of GitHub desktop where you have committed (but not yet pushed) a change, and where you have changed two files, but those changes are not yet commited.
+6. Include a **screenshot** of GitHub Desktop where you have committed (but not yet pushed) a change, and where you have changed two files, but those changes are not yet commited.
 7. Create a **branch** of your repository. Make some small changes while in this branch and push them. Open a **pull request**, and include a link it.
 8. Explain any difficulties that you have encountered in the process
 
