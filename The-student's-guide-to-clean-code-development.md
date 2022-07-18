@@ -41,14 +41,16 @@ Create a small report showing what you have done.
 # Task 3 - Test-driven development
 
 ## Description
-An important aspect of Swan is that tests are the main driving force of the development. Setting up benchmark cases as tests and then ensuring that this code always passes these tests is Swan's bread and butter. This week you will:
+An important aspect of Swan is that tests are the main driving force of the development. Setting up benchmark cases as tests and then ensuring that this code always passes these tests is Swan's bread and butter. Also, you have already seen that the development of Swan occurs in GitHub, which uses _Issues_ and _Projects_ to help push development. This week you will:
 1. Learn about unit testing
 2. Set up your own tests
+3. Create some Issues and Projects for your repository
 
 ## To-do
-1. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
-2. **Create various tests** for your code (remember that units you test can have various scopes!). Explain which tests you have created and **why**, as well as how you have **validated** that the results are accurate.
-3. Run a **code coverage analysis** within MATLAB using the tests you have created. Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
+1. Before you start, take a look at the rest of the tasks. Using GitHub, create a _Milestone_ for this task, and _Issues_ for the rest of the bulletpoints of this task. After that, create a _Project_ and reflect the progress you make during the week there as you complete the various tasks.
+2. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
+3. **Create various tests** for your code (remember that units you test can have various scopes!). Explain which tests you have created and **why**, as well as how you have **validated** that the results are accurate.
+4. Run a **code coverage analysis** within MATLAB using the tests you have created. Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
 
 # Task 4 - Code refactoring
 ## Description
