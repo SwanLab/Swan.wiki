@@ -57,8 +57,12 @@ An important aspect of Swan is that tests are the main driving force of the deve
 ## To-do
 1. Before you start, take a look at the rest of the tasks. Using GitHub, create a _Milestone_ for this task, and _Issues_ for the rest of the bulletpoints of this task. After that, create a _Project_ and reflect the progress you make during the week there as you complete the various tasks.
 2. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
-3. **Create various tests** for your code (remember that units you test can have various scopes!). Explain which tests you have created and **why**, as well as how you have **validated** that the results are accurate.
-4. Run a **code coverage analysis** within MATLAB using the tests you have created. Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
+3. **Create various tests** for your code:
+* Create a test to ensure that the stiffness matrix has been assembled properly
+* Create a test to check that the total force coincides with the expected value
+* Create a test to check that the displacements have the expected value using a Direct and an Iterative solver.
+* If you want to cover additional parts of the code, feel free to add more tests and explain why you added them.
+4. Run a **code coverage analysis** within MATLAB using the tests you have created (use _Run_> _Run and time_). Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
 
 # Task 4 - Code refactoring
 ## Description
