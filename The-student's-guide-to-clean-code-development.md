@@ -36,7 +36,15 @@ Create a small report showing what you have done.
 3. Explain what the different **types of data access** are. Explain why favoring **private** properties and methods is considered a **good coding practice**.
 4. [This code](https://github.com/SwanLab/Swan/blob/master/FEM/computemasterslave.m) and [this code](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m) perform similar actions, but the second follows an object-oriented approach. Explain the **difference** between the private methods in lines 31-75 and the method in line 81 (_hint: look at lines 29 and 79_).
 5. Take a look at [this class](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m), [this class](https://github.com/SwanLab/Swan/blob/master/FEM/Problem/ElasticProblem.m) and [this class](https://github.com/SwanLab/Swan/blob/01036402f3bf9ba6bca3461d343c46f81005ca03/FEM/Mesh/Symmetrizer.m). **List** all the design patterns that you notice, as well as any clean code practices you find.
-6. Create a **_Solver_ class** in MATLAB, which will act as the parent class of two types of Solver: **Direct** and **Iterative**. Implement these classes as well. **Replace** the solving process in your code with the new Solver class. Push the changes and include a link to your commit.
+6. Time to create your first class and include it in the code:
+* The goal is to replace the line which calculates the displacements _u<sub>L</sub>_ at the free nodes, which is located in your your _solve system_ function.
+* It will be replaced by the _Solver_ class, which will take two arguments: a generic LHS matrix and a generic RHS vector, such that _LHS · x = RHS_
+* Create a _DirectSolver_ class with a function that solves the system of equations directly.
+* Create an _IterativeSolver_ class with a function that solves the system of equations iteratively, using MATLAB's `pcg` function.
+* Create a _Solver_ class. This class will act as the parent class of the two solvers that you have previously created. Implement a method to create either a Direct or an Iterative solver, using a simple `switch` structure.
+* Use this _Solver_ class in your code to calculate _u<sub>L</sub>_.
+
+7. Push the changes and include a link to your commit. Remember to explain any hurdles you have found along the week!
 
 # Task 3 - Test-driven development
 
