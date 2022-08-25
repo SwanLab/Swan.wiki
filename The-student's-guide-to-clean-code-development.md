@@ -92,8 +92,7 @@ During the following two weeks you will learn how to analyze the sequence of any
 1. **Write** a small report in PDF explaining with your own words the following topics:
 * Definition of the Unified Modeling Language.
 * Explanation of the differences between composition, association and inheritance, and how each link is graphically represented.
-2. **Create** a new _toy_ example, with the corresponding set of classes and based in the topic you prefer. You can also use an example from the Internet. Show a screenshot of the first commit of your _toy_ example.
-3. Make a neat copy of your first UML diagram of previous _toy_ example and **present** the final result in a PDF file.
+2. Make a neat copy of your first UML diagram of your _Estructures Aeroespacials_ code and **present** the final result in a PDF file.
 4. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 * Speak with your mentor and **review** your first UML.
 
@@ -114,7 +113,7 @@ In this week you will be continuing the learning process of how to analyze and r
 
 1. **Write** a small report in PDF with your first UML diagram improvement points discussed with your mentor in previous task.
 2. Refactor your code, based in the improvement points, and **show** a screenshot of the refactoring commit.
-3. Make a neat copy of your improved UML diagram of the _toy_ example and **present** the final result in a PDF file.
+3. Make a neat copy of your improved UML diagram of the _Estructures Aeroespacials_ code and **present** the final result in a PDF file.
 4. **Write** a small report in PDF explaining with your own words and opinion the advantages and disadvantages of UML modeling.
 
 **Hints:**
