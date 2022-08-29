@@ -19,5 +19,5 @@ The relevance deals with the internal significance of the code, how it is connec
 * Do not create classes with more than 100 lines.
 * Make sure that functions have some cohesion with its class. You cannot create functions which computation is not inside the scope of your class (for instance, computing the stress inside a class called _StiffnessMatrixComputer_).
 * Compose classes with other classes when optimizing your code.
-* Do not repeat code. Instead, create new classes that uses this part of the code and are later instantiated.
-* Make your code as private as possible regarding the definition of property and methods. Use the needed public properties and functions, only (for instance, the constructor and computing functions, or output properties).
+* Do not repeat code. Instead, create new classes or functions that uses this part of the code and are later instantiated.
+* Make your class as private as possible regarding the definition of properties and methods. Use the minimum public properties and functions necessary. For instance, common public functions are only the constructor and global computations, while public properties are usually output variables that another class needs when composed with the former.
