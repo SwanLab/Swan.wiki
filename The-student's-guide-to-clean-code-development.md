@@ -37,6 +37,11 @@ Create a small report showing what you have done.
 4. [This code](https://github.com/SwanLab/Swan/blob/master/FEM/computemasterslave.m) and [this code](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m) perform similar actions, but the second follows an object-oriented approach. Explain the **difference** between the private methods in lines 31-75 and the method in line 81 (_hint: look at lines 29 and 79_).
 5. Take a look at [this class](https://github.com/SwanLab/Swan/blob/c1bfb2a22b5e17a3bcadd77b45bc0614f4152199/FEM/Preprocess/MasterSlaveRelator.m), [this class](https://github.com/SwanLab/Swan/blob/master/FEM/Problem/ElasticProblem.m) and [this class](https://github.com/SwanLab/Swan/blob/01036402f3bf9ba6bca3461d343c46f81005ca03/FEM/Mesh/Symmetrizer.m). **List** all the design patterns that you notice, as well as any clean code practices you find.
 6. Time to create your first class and include it in the code:
+* The goal is to replace the lines which compute the global stiffness matrix.
+* These lines will be replaced by the _GlobalStiffnessMatrixComputer_ class, which will take four arguments: the matrix of elemental stiffness matrices _K<sub>elem</sub>_, the nodal connectivities matrix _T<sub>nod</sub>_, the number of nodes and the number of degrees of freedom at each node.
+* Create and use previous class in your code to compute the global stiffness matrix.
+
+7. Time to go one step further and create the following set of classes to include in the code:
 * The goal is to replace the line which calculates the displacements _u<sub>L</sub>_ at the free nodes, which is located in your your _solve system_ function.
 * It will be replaced by the _Solver_ class, which will take two arguments: a generic LHS matrix and a generic RHS vector, such that _LHS · x = RHS_
 * Create a _DirectSolver_ class with a function that solves the system of equations directly.
@@ -44,7 +49,7 @@ Create a small report showing what you have done.
 * Create a _Solver_ class. This class will act as the parent class of the two solvers that you have previously created. Implement a method to create either a Direct or an Iterative solver, using a simple `switch` structure.
 * Use this _Solver_ class in your code to calculate _u<sub>L</sub>_.
 
-7. Push the changes and include a link to your commit. Remember to explain any hurdles you have found along the week!
+8. Push the changes and include a link to your commit. Remember to explain any hurdles you have found along the week!
 
 # Task 3 - Test-driven development
 
@@ -57,12 +62,12 @@ An important aspect of Swan is that tests are the main driving force of the deve
 ## To-do
 1. Before you start, take a look at the rest of the tasks. Using GitHub, create a _Milestone_ for this task, and _Issues_ for the rest of the bulletpoints of this task. After that, create a _Project_ and reflect the progress you make during the week there as you complete the various tasks.
 2. Explain what **unit testing** is, and why it is useful to devote some time to create such tests.
-3. **Create various tests** for your code:
-* Create a test to ensure that the stiffness matrix has been assembled properly
+3. **Create** the first test for your code: ensure that the stiffness matrix has been assembled properly.
+4. **Create more tests** for your code:
 * Create a test to check that the total force coincides with the expected value
 * Create a test to check that the displacements have the expected value using a Direct and an Iterative solver.
 * If you want to cover additional parts of the code, feel free to add more tests and explain why you added them.
-4. Run a **code coverage analysis** within MATLAB using the tests you have created (use _Run_> _Run and time_). Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
+5. Run a **code coverage analysis** within MATLAB using the tests you have created (use _Run_> _Run and time_). Include a screenshot of the analysis and comment on the results you have obtained: are they good enough?
 
 # Task 4 - Code refactoring
 ## Description
