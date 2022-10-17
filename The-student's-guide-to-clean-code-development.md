@@ -140,6 +140,7 @@ In this week you will use the concepts previously learnt regarding UML modeling,
 2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 
 **Hints:**
+* Open the _Task7.m matlab_ file, located in the _Swan/Wiki_ folder. Insert a debug point in line 11 and run the code.
 * Use the step-in button while debugging your code.
 * Use the _Lucidchart_ software for your UML modeling.
 
@@ -158,6 +159,6 @@ In this week you will consolidate the concepts previously learnt regarding UML m
 2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 
 **Hints:**
+* Open the _Task8.m matlab_ file, located in the _Swan/Wiki_ folder. Insert a debug point in line 9 and run the code.
 * Use the step-in button while debugging your code.
 * Use the _Lucidchart_ software for your UML modeling.
-* Run the TopOpt_Computer class with a debug point at the constructor function.
