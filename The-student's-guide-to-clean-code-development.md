@@ -20,6 +20,8 @@ Create a small report (perhaps as a MATLAB live script) showing what you have do
 7. Create a **branch** of your repository. Make some small changes while in this branch and push them. Open a **pull request**, and include a link it.
 8. Explain any difficulties that you have encountered in the process
 
+NOTE: This [picture](https://user-images.githubusercontent.com/87600853/202995196-99126e24-d5de-4514-8bf0-ab422b72f90f.png) may help you to understand the different kind of work flows present during clean code development.
+
 # Task 2 - Object-oriented programming and clean code in MATLAB
 
 ## Description
