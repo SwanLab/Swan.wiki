@@ -135,16 +135,19 @@ In this week you will use the concepts previously learnt regarding UML modeling,
 
 * Understand how the sequence of FEM code (inside the Swan repository) is analyzed with Matlab.
 * Represent graphically the UML diagram of the FEM code.
+* Explore also the post-processing features of the code.
 
 ## To Do
 
 1. Make a neat copy of your FEM UML diagram and **present** the final result in a PDF file.
-2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
+2. **Present** several pictures of your FEM results, post-processed with GiD software (displacements, stresses and strains). You can use the same problem as the one used for the UML.
+3. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 
 **Hints:**
 * Open the _Task7.m matlab_ file, located in the _Swan/Wiki_ folder. Insert a debug point in line 11 and run the code.
 * Use the step-in button while debugging your code.
 * Use the _Lucidchart_ software for your UML modeling.
+* Set the printing variable to true inside the input file of your FEM problem to obtain the .res files (necessary to post-process the results in GiD). You may test both MACRO and MICRO problems.
 
 # Task 8: UML of Topology Optimization code in Swan repository
 
