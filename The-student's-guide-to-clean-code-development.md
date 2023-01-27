@@ -157,11 +157,12 @@ In this week you will consolidate the concepts previously learnt regarding UML m
 
 * Understand how the sequence of Topology Optimization code (inside the Swan repository) is analyzed with Matlab.
 * Represent graphically the UML diagram of the Topology Optimization code.
+* Explore also the post-processing features of the code.
 
 ## To Do
 
 1. Make a neat copy of your Topology Optimization UML diagram and **present** the final result in a PDF file.
-2. **Present** several pictures of your TopOpt results, post-processed with GiD software (design variable). You can use the same problem as the one used for the UML.
+2. **Present** a picture of your TopOpt result, post-processed with GiD software (design variable). You can use the same problem as the one used for the UML.
 3. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 
 **Hints:**
