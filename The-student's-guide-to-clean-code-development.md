@@ -147,7 +147,7 @@ In this week you will use the concepts previously learnt regarding UML modeling,
 * Open the _Task7.m matlab_ file, located in the _Swan/Wiki_ folder. Insert a debug point in line 11 and run the code.
 * Use the step-in button while debugging your code.
 * Use the _Lucidchart_ software for your UML modeling.
-* Set the printing variable to true inside the input file of your FEM problem to obtain the .res files (necessary to post-process the results in GiD). You may test both MACRO and MICRO problems.
+* Add the line "fem.print(file)" inside the Task7.m file to obtain the .res files (necessary to post-process the results in GiD).
 
 # Task 8: UML of Topology Optimization code in Swan repository
 
@@ -161,9 +161,11 @@ In this week you will consolidate the concepts previously learnt regarding UML m
 ## To Do
 
 1. Make a neat copy of your Topology Optimization UML diagram and **present** the final result in a PDF file.
-2. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
+2. **Present** several pictures of your TopOpt results, post-processed with GiD software (design variable). You can use the same problem as the one used for the UML.
+3. **Write** a small report in PDF explaining the main difficulties that you have encountered during this task.
 
 **Hints:**
 * Open the _Task8.m matlab_ file, located in the _Swan/Wiki_ folder. Insert a debug point in line 9 and run the code.
 * Use the step-in button while debugging your code.
 * Use the _Lucidchart_ software for your UML modeling.
+* Set the printing variable to true inside the input file of your TopOpt problem to obtain the .res files (necessary to post-process the results in GiD). You may test both MACRO and MICRO problems.
