@@ -9,3 +9,12 @@ After that, open the Swan repository from GitHub Desktop. Click on _Repository_ 
 Note: for linux users the remote repository structure may be the following:
 
 `https://YOUR_USERNAME_HERE:YOUR_PERSONAL_ACCESS_TOKEN@github.com/SwanLab/Swan.git`
+
+# Which toolboxes are required?
+- Signal Processing
+- Optimization
+- Symbolic
+- Curve Fitting
+- PDEs
+- Machine & Deep Learning
+- Image Processing
