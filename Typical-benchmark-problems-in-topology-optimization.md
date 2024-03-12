@@ -35,4 +35,7 @@ In general terms:
 
 ## 2D Cantilever beam
 
-...
+<img src="https://github.com/SwanLab/Swan/assets/87600853/c7d8572c-407d-46a3-8cc4-696358129785" width="500">
+
+* $u_D = [0,0] \ \forall \ (x,y)\in\Gamma_D$
+* $f_N = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
