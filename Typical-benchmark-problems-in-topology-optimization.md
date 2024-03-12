@@ -37,13 +37,13 @@ In general terms:
 
 <img src="https://github.com/SwanLab/Swan/assets/87600853/c7d8572c-407d-46a3-8cc4-696358129785" width="500">
 
-* $**u** = [0,0] \ \forall \ (x,y)\in\Gamma_D$
-* $**f** = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
+* $\mathbf{u} = [0,0] \ \forall \ (x,y)\in\Gamma_D$
+* $\mathbf{f} = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
 
 ## 2D MBB beam
 
 <img src="https://github.com/SwanLab/Swan/assets/87600853/76044b2d-c581-4ff5-8dae-ac5544deee96" width="1000">
 
 * $u_y = 0 \ \forall \ (x,y)\in\Gamma_D^{(1)}$
-* $**u** = [0,0] \ \forall \ (x,y)\in\Gamma_D^{(2)}$
-* $**f** = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
+* $\mathbf{u} = [0,0] \ \forall \ (x,y)\in\Gamma_D^{(2)}$
+* $\mathbf{f} = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
