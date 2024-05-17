@@ -40,10 +40,17 @@ In general terms:
 * $\mathbf{u} = [0,0] \ \forall \ (x,y)\in\Gamma_D$
 * $\mathbf{f} = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
 
-## 2D MBB beam
+## 2D MBB beam (aka Bridge)
 
 <img src="https://github.com/SwanLab/Swan/assets/87600853/76044b2d-c581-4ff5-8dae-ac5544deee96" width="1000">
 
 * $u_y = 0 \ \forall \ (x,y)\in\Gamma_D^{(1)}$
 * $\mathbf{u} = [0,0] \ \forall \ (x,y)\in\Gamma_D^{(2)}$
+* $\mathbf{f} = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
+
+## Arch
+
+<img src="https://github.com/SwanLab/Swan/assets/87600853/344745ec-2464-4647-80c7-b1adeb5c83e4" width="500">
+
+* $\mathbf{u} = [0,0] \ \forall \ (x,y)\in\Gamma_D$
 * $\mathbf{f} = [0,-1] \ \forall \ (x,y)\in\Gamma_N$
