@@ -6,10 +6,11 @@ In what follows $a, b, c: \Omega \subset \mathbb{R}^d \to \mathbb{R}$ denote sca
 Differential operators are currently defined for Lagrangian Functions.
 | Operation            | Expression                                          | Input                      | Output             | Swan        |
 |----------------------|-----------------------------------------------------|----------------------------|--------------------|------------------|
-| Gradient             | $\nabla a$                                          | Scalar Lagrangian Function | Vector Domain Function | `Grad(a)`  or `a.grad()`      |
-| Symmetric Gradient   | $\nabla^s a = \frac{\nabla a + \nabla a^T}{2}$      | Scalar Lagrangian Function | Vector Domain Function | `SymGrad(a)`  or `a.()`    |
-| Divergence           | $\nabla \cdot f$                                    | Vector Lagrangian Function | Scalar Function        | `Divergence(f)` or `a.div()`  |
-| Laplacian            | $\Delta a$                                          | Scalar Lagrangian Function | Scalar Function        | `Laplacian(f)` or `a.()`  |
+| Gradient             | `∇a`                                    | Scalar Lagrangian Function | Vector Domain Function | `Grad(a)` or `a.computeGrad()`|
+| Symmetric Gradient   | `∇ˢa = (∇a + (∇a)ᵀ) / 2`     | Scalar Lagrangian Function | Vector Domain Function | `SymGrad(a)` |
+| Divergence           | `div(f)`                                   | Vector Lagrangian Function | Scalar Function        | `Divergence(f)` or `a.computeDiv()` |
+| Laplacian            | `Δa`                                          | Scalar Lagrangian Function | Scalar Function        ||
+| Curl           | `curl f`                                            | Vector Lagrangian Function | Vector Function        | `f.computeCurl()` |
 
 
 ## Algebric Operations
@@ -26,9 +27,9 @@ In this section we describe operations can be defined for `DomainFunctions` or `
 ## Norms and Inner Products
 | Operation           | Formula                                          | Input                         | Output       |Swan |
 |--------------------|-------------------------------------------------|------------------------------|-------------|------------------------------|
-| L2 Inner Product  | `⟨f, g⟩ = ∫(Ω) f ⋅ g`                           | Vector/Scalar Functions      | Real Number | -                            |
-| L2 Norm           | `‖a‖ = sqrt(⟨a, a⟩)`                            | Vector/Scalar Functions      | Real Number |     |
-| H1 Inner Product  | `⟨a, b⟩ = ∫(Ω) a ⋅ b + ∇a ⋅ ∇b`                 | Vector/Real Functions        | Real Number | -                            |
-| H1 Norm           | `‖a‖ = sqrt(⟨a, a⟩)`                            | Vector/Real Functions        | Real Number |     |
+| L2 Inner Product  | `⟨f, g⟩ = ∫ f ⋅ g`                           | Vector/Scalar Functions      | Real Number | `ScalarProduct(f,g,'L2')`                            |
+| L2 Norm           | `‖f‖ = sqrt(⟨a, a⟩)`                            | Vector/Scalar Functions      | Real Number |  `Norm(f,'L2')` or `a.normalize('L2')`  |
+| H1 Inner Product  | `⟨f, g⟩ = ∫f ⋅ g + ε∇f ⋅ ∇g`                 | Vector/Real Functions        | Real Number | `ScalarProduct(f,g,'H1',epsilon)`                            |
+| H1 Norm           | `‖f‖ = sqrt(⟨f, f⟩)`                            | Vector/Real Functions        | Real Number | `Norm(f,'H1', epsilon)` or `a.normalize('H1',epsilon)`    |
 
 
