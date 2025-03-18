@@ -4,14 +4,19 @@ In what follows $a, b, c: \Omega \subset \mathbb{R}^d \to \mathbb{R}$ denote sca
 
 ## Differential Operators
 Differential operators are currently defined for Lagrangian Functions.
-| Operation            | Expression                                          | Input                      | Output             | Swan        |
-|----------------------|-----------------------------------------------------|----------------------------|--------------------|------------------|
-| Gradient             | `∇a`                                    | Scalar Lagrangian Function | Vector Domain Function | `Grad(a)` or `a.computeGrad()`|
-| Symmetric Gradient   | `∇ˢa = (∇a + (∇a)ᵀ) / 2`     | Scalar Lagrangian Function | Vector Domain Function | `SymGrad(a)` |
-| Divergence           | `div(f)`                                   | Vector Lagrangian Function | Scalar Function        | `Divergence(f)` or `a.computeDiv()` |
-| Laplacian            | `Δa`                                          | Scalar Lagrangian Function | Scalar Function        ||
-| Curl           | `curl f`                                            | Vector Lagrangian Function | Vector Function        | `f.computeCurl()` |
-
+| Operation                         | Expression               |  Swan                                  | Notes          |
+|-----------------------------------|--------------------------|----------------------------------------|----------------|
+| Partial Derivative                | `∂u / ∂xᵢ`               | `Partial(u, i)`                        |                |
+| Gradient                          | `∇u`                     |`Grad(u)`                               |                |
+| Symmetric Gradient                | `∇ˢu = (∇u + (∇u)ᵀ) / 2` |`SymGrad(u)`                            |                |
+| Divergence                        | `div(u)`                 | `Divergence(u)`                        |                |
+| Laplacian                         | `Δu`                     | `u.computeLaplacianFun(xV)`            |  `xV are the Gauss points` |            |
+| Curl                              | `curl u`                 | `u.computeCurl()`                      |  `Only for 2D?`|
+| Deviatoric                        | `      `                 | `Deviatoric(A)`                        |                |
+| Volumetric Strain                 | `      `                 | `VolumetricStrain(u)`                  |                |
+| Deviatoric Strain                 | `      `                 | `DeviatoricStrain(u)`                  |                |
+| Deviatoric Elastic Energy Density | `      `                 | `DeviatoricElasticEnergyDensity(u,mu)` |                |
+| Volumetric Elastic Energy Density | `      `                 | `VolumetricElasticEnergyDensity(u,mu)` |                |
 
 ## Algebric Operations
 In this section we describe operations can be defined for `DomainFunctions` or `LagrangianFunction`.
@@ -23,13 +28,24 @@ In this section we describe operations can be defined for `DomainFunctions` or `
 | Vector - Vector (Outer Product) | `[f ⊗ g]_{ij} = f_i g_j`                                                                          | Vector Functions                 | Second Order Tensor Function    | -                     |
 | Tensor - Tensor (Double Dot Product) |                                                             | Tensor Functions                 | Tensor Function with Double Contraction                | `DDP(A, B)`            |
 
-
 ## Norms and Inner Products
-| Operation           | Formula                                          | Input                         | Output       |Swan |
-|--------------------|-------------------------------------------------|------------------------------|-------------|------------------------------|
-| L2 Inner Product  | `⟨f, g⟩ = ∫ f ⋅ g`                           | Vector/Scalar Functions      | Real Number | `ScalarProduct(f,g,'L2')`                            |
-| L2 Norm           | `‖f‖ = sqrt(⟨a, a⟩)`                            | Vector/Scalar Functions      | Real Number |  `Norm(f,'L2')` or `a.normalize('L2')`  |
-| H1 Inner Product  | `⟨f, g⟩ = ∫f ⋅ g + ε∇f ⋅ ∇g`                 | Vector/Real Functions        | Real Number | `ScalarProduct(f,g,'H1',epsilon)`                            |
-| H1 Norm           | `‖f‖ = sqrt(⟨f, f⟩)`                            | Vector/Real Functions        | Real Number | `Norm(f,'H1', epsilon)` or `a.normalize('H1',epsilon)`    |
+| Operation          | Definition                                      |Swan                               |
+|--------------------|-------------------------------------------------|-----------------------------------|
+| L2 Inner Product   | `⟨f, g⟩ = ∫ f ⋅ g`                               | `ScalarProduct(f,g,'L2')`         |
+| L2 Norm           | `‖f‖ = sqrt(⟨a, a⟩)`                             |  `Norm(f,'L2')`                    |
+| H1 Inner Product  | `⟨f, g⟩ = ∫f ⋅ g + ε∇f ⋅ ∇g`                      | `ScalarProduct(f,g,'H1',epsilon)`  |
+| H1 Norm           | `‖f‖ = sqrt(⟨f, f⟩)`                             |  `Norm(f,'H1', epsilon)`|
 
 
+## Integral Operations
+| Function | Definition               |  Swan          | Notes          |
+|----------|--------------------------|----------------|--------------- |
+| Mean     | `(1 / \|Ω\|)∫_Ω f(x) dx` | `Mean(f,quad)` | `f` is a Lagrangian or Domain Function defined over a mesh, representing the domain `Ω`. The operator computes the numerical integral of `f` over the mesh using quadrature with a specified order, denoted as quad.|
+
+## Nonlinear Functions
+| Function                          |  Expression                                 | Swan           |
+|-----------------------------------|---------------------------------------------|----------------|
+| Logarithm                         |  `log(u)`                                   |  `u.log()`      |
+| Exponential                       |  `exp(u)`                                   |  `u.exp()`     |
+| Square Root                       |  `x^(1/2)`                                   |  `u.sqrt()`      |
+| Heaviside                         |  `H(x) = 0, if x < 0, H(x) = 1, if x >= 0`  |  `Heaviside(x)`|
