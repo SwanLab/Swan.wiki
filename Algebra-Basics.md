@@ -43,9 +43,9 @@ In this section we describe operations can be defined for `DomainFunctions` or `
 | Mean     | `(1 / \|Ω\|)∫_Ω f(x) dx` | `Mean(f,quad)` | `f` is a Lagrangian or Domain Function defined over a mesh, representing the domain `Ω`. The operator computes the numerical integral of `f` over the mesh using quadrature with a specified order, denoted as quad.|
 
 ## Nonlinear Functions
-| Function                          |  Expression                                 | Swan           |
-|-----------------------------------|---------------------------------------------|----------------|
-| Logarithm                         |  `log(u)`                                   |  `u.log()`      |
-| Exponential                       |  `exp(u)`                                   |  `u.exp()`     |
-| Square Root                       |  `x^(1/2)`                                   |  `u.sqrt()`      |
-| Heaviside                         |  `H(x) = 0, if x < 0, H(x) = 1, if x >= 0`  |  `Heaviside(x)`|
+| Function                          |  Expression                                 |
+|-----------------------------------|-------------------------------------------- |
+| Logarithm                         |  `log(u)`                                   |
+| Exponential                       |  `exp(u)`                                   |
+| Square Root                       |  `sqrt(u)`                                  |
+| Heaviside                         |  `Heaviside(x)`                             |
