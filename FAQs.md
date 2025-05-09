@@ -18,3 +18,4 @@ Note: for linux users the remote repository structure may be the following:
 - PDEs
 - Machine & Deep Learning
 - Image Processing
+- Statistics and Machine Learning
